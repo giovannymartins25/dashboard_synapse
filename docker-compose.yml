@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   db:
     image: mysql:8.4
@@ -8,8 +6,8 @@ services:
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: saude_inteligente
-      MYSQL_USER: root
-      MYSQL_PASSWORD: root
+      MYSQL_USER: saude_user
+      MYSQL_PASSWORD: saude_password
     ports:
       - '3306:3306'
     volumes:

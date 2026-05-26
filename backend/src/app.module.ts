@@ -3,6 +3,16 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
+import { AuthModule } from './auth/auth.module';
+import { UbsModule } from './ubs/ubs.module';
+import { UsuariosModule } from './usuarios/usuarios.module';
+import { PacientesModule } from './pacientes/pacientes.module';
+import { FilaModule } from './fila/fila.module';
+import { LogsModule } from './logs/logs.module';
+import { NotificacoesModule } from './notificacoes/notificacoes.module';
+import { ExamesModule } from './exames/exames.module';
+import { CiclosModule } from './ciclos/ciclos.module';
+import { DashboardModule } from './dashboard/dashboard.module';
 
 @Module({
   imports: [
@@ -21,9 +31,19 @@ import { AppService } from './app.service';
         password: configService.get<string>('DB_PASSWORD', 'saude_password'),
         database: configService.get<string>('DB_DATABASE', 'saude_inteligente'),
         autoLoadEntities: true,
-        synchronize: configService.get<boolean>('DB_SYNCHRONIZE', true),
+        synchronize: configService.get<string>('DB_SYNCHRONIZE', 'true') === 'true',
       }),
     }),
+    AuthModule,
+    UsuariosModule,
+    UbsModule,
+    PacientesModule,
+    FilaModule,
+    LogsModule,
+    NotificacoesModule,
+    ExamesModule,
+    CiclosModule,
+    DashboardModule,
   ],
   controllers: [AppController],
   providers: [AppService],
