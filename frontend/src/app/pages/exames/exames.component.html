@@ -1,0 +1,174 @@
+<div class="page-header">
+  <div class="header-title-area">
+    <span class="page-subtitle">SOLICITAÇÃO, AGENDA E RESULTADO</span>
+    <h2 class="page-title">Exames</h2>
+  </div>
+  <button class="btn-refresh">Atualizar</button>
+</div>
+
+<!-- Filters Card -->
+<div class="card filter-card">
+  <div class="filter-grid">
+    <div class="form-field">
+      <label for="search-patient">Paciente</label>
+      <input type="text" id="search-patient" placeholder="Buscar por nome ou CPF" class="form-input">
+    </div>
+    <div class="form-field">
+      <label for="search-type">Tipo de exame</label>
+      <input type="text" id="search-type" placeholder="Ex.: Hemograma" class="form-input">
+    </div>
+    <div class="form-field">
+      <label for="search-ubs">UBS</label>
+      <select id="search-ubs" class="form-select">
+        <option>Todas</option>
+        <option>UBS Central</option>
+        <option>UBS Jardim Primavera</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label for="search-status">Status</label>
+      <select id="search-status" class="form-select">
+        <option>Todos</option>
+        <option>Solicitado</option>
+        <option>Agendado</option>
+        <option>Resultado disponível</option>
+      </select>
+    </div>
+  </div>
+  <div class="filter-actions">
+    <button class="btn-search">Buscar</button>
+  </div>
+</div>
+
+<!-- Main Grid -->
+<div class="page-grid">
+  <!-- Left Column: Exames Cadastrados -->
+  <div class="grid-left">
+    <div class="card table-card">
+      <div class="card-header">
+        <h3 class="card-title">Exames cadastrados</h3>
+      </div>
+
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Paciente</th>
+              <th>Tipo</th>
+              <th>Status</th>
+              <th>Data Agendada</th>
+              <th>Local</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="patient-name">Bruno Carvalho</td>
+              <td>Raio-X torax</td>
+              <td><span class="status-pill status-requested">Solicitado</span></td>
+              <td>-</td>
+              <td>Centro Diagnostico Norte</td>
+            </tr>
+            <tr>
+              <td class="patient-name">Daniel Souza</td>
+              <td>Eletrocardiograma</td>
+              <td><span class="status-pill status-scheduled">Agendado</span></td>
+              <td>08/05/2026 14:34</td>
+              <td>UBS Jardim Primavera</td>
+            </tr>
+            <tr>
+              <td class="patient-name">Carla Mendes</td>
+              <td>Ultrassom abdominal</td>
+              <td><span class="status-pill status-scheduled">Agendado</span></td>
+              <td>09/05/2026 14:34</td>
+              <td>Clinica Parceira Sul</td>
+            </tr>
+            <tr>
+              <td class="patient-name">Ana Beatriz Lima</td>
+              <td>Hemograma completo</td>
+              <td><span class="status-pill status-requested">Solicitado</span></td>
+              <td>-</td>
+              <td>Laboratorio Municipal</td>
+            </tr>
+            <tr>
+              <td class="patient-name">Elisa Martins</td>
+              <td>Glicemia de jejum</td>
+              <td><span class="status-pill status-finished">Resultado disponível</span></td>
+              <td>29/04/2026 14:34</td>
+              <td>Laboratorio Municipal</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column: Cadastrar Exame Form -->
+  <div class="grid-right">
+    <div class="card form-card">
+      <div class="card-header">
+        <h3 class="card-title">Cadastrar exame</h3>
+      </div>
+      <form class="action-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="patient-select">Paciente</label>
+            <select id="patient-select" class="form-select">
+              <option>Selecione</option>
+              <option>Bruno Carvalho</option>
+              <option>Daniel Souza</option>
+              <option>Carla Mendes</option>
+              <option>Ana Beatriz Lima</option>
+              <option>Elisa Martins</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="ubs-select">UBS</label>
+            <select id="ubs-select" class="form-select">
+              <option>UBS Central</option>
+              <option>UBS Jardim Primavera</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="exam-type">Tipo de exame</label>
+            <input type="text" id="exam-type" placeholder="Ex.: Raio-X" class="form-input">
+          </div>
+          <div class="form-field">
+            <label for="exam-status">Status</label>
+            <select id="exam-status" class="form-select">
+              <option>Solicitado</option>
+              <option>Agendado</option>
+              <option>Resultado disponível</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="scheduled-date">Data agendada</label>
+            <input type="datetime-local" id="scheduled-date" class="form-input">
+          </div>
+          <div class="form-field">
+            <label for="exam-location">Local do exame</label>
+            <input type="text" id="exam-location" class="form-input">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="pickup-location">Local de retirada</label>
+            <input type="text" id="pickup-location" class="form-input">
+          </div>
+          <div class="form-field">
+            <label for="result-date">Resultado disponível em</label>
+            <input type="datetime-local" id="result-date" class="form-input">
+          </div>
+        </div>
+
+        <button type="button" class="btn-submit">Salvar</button>
+      </form>
+    </div>
+  </div>
+</div>

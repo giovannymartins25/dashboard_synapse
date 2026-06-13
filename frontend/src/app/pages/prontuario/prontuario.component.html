@@ -1,0 +1,119 @@
+<div class="page-header">
+  <div class="header-title-area">
+    <span class="page-subtitle">PRONTUÁRIO OPERACIONAL</span>
+    <h2 class="page-title">Ana Beatriz Lima</h2>
+  </div>
+  <a [routerLink]="['/pacientes']" class="btn-back">Voltar</a>
+</div>
+
+<!-- Top Section: Patient Details and Suggested Redistribution -->
+<div class="top-row-grid">
+  <!-- Left Card: Dados do paciente -->
+  <div class="card patient-details-card">
+    <div class="card-header">
+      <h3 class="card-title">Dados do paciente</h3>
+    </div>
+    
+    <div class="details-grid">
+      <!-- Col 1 -->
+      <div class="details-col">
+        <div class="detail-item">
+          <span class="detail-label">CPF</span>
+          <span class="detail-value">11122233344</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Nascimento</span>
+          <span class="detail-value">14/03/1988</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Telefone</span>
+          <span class="detail-value">11988880001</span>
+        </div>
+      </div>
+      <!-- Col 2 -->
+      <div class="details-col">
+        <div class="detail-item">
+          <span class="detail-label">E-mail</span>
+          <span class="detail-value">ana.lima@email.com</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Endereço</span>
+          <span class="detail-value">Rua A, 10</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Realocação</span>
+          <span class="detail-value text-teal">Aceita</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cycle Actions Section -->
+    <div class="cycle-action-area">
+      <div class="form-field">
+        <label for="new-cycle-ubs">UBS do novo ciclo</label>
+        <div class="inline-action-group">
+          <select id="new-cycle-ubs" class="form-select">
+            <option>UBS Central</option>
+            <option>UBS Jardim Primavera</option>
+          </select>
+          <button class="btn-submit">Abrir novo ciclo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Card: Redistribuição sugerida -->
+  <div class="card redistribution-card">
+    <div class="card-header card-header-split">
+      <h3 class="card-title">Redistribuição sugerida</h3>
+      <button class="btn-calculate">Calcular</button>
+    </div>
+    <div class="redistribution-body">
+      <!-- Empty/Placeholder area styled elegantly -->
+      <div class="placeholder-content">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="placeholder-icon">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+        <p>Clique em calcular para ver as recomendações de redistribuição da UBS do paciente.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Section: Ciclos, Exames, Notificações cards -->
+<div class="bottom-row-grid">
+  <!-- Card 1: Ciclos -->
+  <div class="card history-summary-card">
+    <div class="card-header">
+      <h3 class="card-title">Ciclos</h3>
+    </div>
+    <div class="history-item">
+      <h4 class="history-item-title">#1 - exame_solicitado</h4>
+      <span class="history-item-sub">UBS Central - 28/04/2026 14:34</span>
+    </div>
+  </div>
+
+  <!-- Card 2: Exames -->
+  <div class="card history-summary-card">
+    <div class="card-header">
+      <h3 class="card-title">Exames</h3>
+    </div>
+    <div class="history-item">
+      <h4 class="history-item-title">Hemograma completo</h4>
+      <span class="history-item-sub">solicitado - Laboratorio Municipal</span>
+    </div>
+  </div>
+
+  <!-- Card 3: Notificações -->
+  <div class="card history-summary-card">
+    <div class="card-header">
+      <h3 class="card-title">Notificações</h3>
+    </div>
+    <div class="history-item">
+      <h4 class="history-item-title">lembrete_7_dias</h4>
+      <span class="history-item-sub">enviado - A UBS identificou pendência no seu ciclo de atendimento. Entre em contato.</span>
+    </div>
+  </div>
+</div>

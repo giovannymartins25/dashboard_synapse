@@ -1,0 +1,173 @@
+<div class="page-header">
+  <div class="header-title-area">
+    <span class="page-subtitle">CICLO ABERTO ATÉ FECHAMENTO</span>
+    <h2 class="page-title">Ciclos de atendimento</h2>
+  </div>
+  <button class="btn-refresh">Atualizar</button>
+</div>
+
+<!-- Filters Card -->
+<div class="card filter-card">
+  <div class="filter-group">
+    <div class="form-field">
+      <label for="ubs-filter">UBS</label>
+      <select id="ubs-filter" class="form-select">
+        <option>Todas</option>
+        <option>UBS Central</option>
+        <option>UBS Jardim Primavera</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label for="status-filter">Status</label>
+      <select id="status-filter" class="form-select">
+        <option>Todos</option>
+        <option>Finalizado</option>
+        <option>Exame solicitado</option>
+        <option>Exame agendado</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- Main Grid -->
+<div class="page-grid">
+  <!-- Left Column: Ciclos Registrados -->
+  <div class="grid-left">
+    <div class="card table-card">
+      <div class="card-header">
+        <h3 class="card-title">Ciclos registrados</h3>
+      </div>
+      
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar por paciente, CPF, UBS ou responsável" class="form-input search-input">
+        <button class="btn-search">Buscar</button>
+      </div>
+
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Paciente</th>
+              <th>UBS</th>
+              <th>Status</th>
+              <th>Responsável</th>
+              <th>Última Atualização</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="patient-name">Fernando Costa</td>
+              <td>UBS Jardim Primavera</td>
+              <td><span class="status-pill status-finished">Finalizado</span></td>
+              <td>Diego Nunes</td>
+              <td>05/05/2026 14:34</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="btn-action text-finished">Finalizado</button>
+                  <button class="btn-action text-blue">Atualizar</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="patient-name">Bruno Carvalho</td>
+              <td>UBS Central</td>
+              <td><span class="status-pill status-requested">Exame solicitado</span></td>
+              <td>Camila Rocha</td>
+              <td>04/05/2026 14:34</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="btn-action text-requested">Exames</button>
+                  <button class="btn-action text-blue">Atualizar</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="patient-name">Daniel Souza</td>
+              <td>UBS Jardim Primavera</td>
+              <td><span class="status-pill status-scheduled">Exame agendado</span></td>
+              <td>Diego Nunes</td>
+              <td>02/05/2026 14:34</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="btn-action text-scheduled">Exames</button>
+                  <button class="btn-action text-blue">Atualizar</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="patient-name">Carla Mendes</td>
+              <td>UBS Central</td>
+              <td><span class="status-pill status-scheduled">Exame agendado</span></td>
+              <td>Camila Rocha</td>
+              <td>29/04/2026 14:34</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="btn-action text-scheduled">Exames</button>
+                  <button class="btn-action text-blue">Atualizar</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="patient-name">Ana Beatriz Lima</td>
+              <td>UBS Central</td>
+              <td><span class="status-pill status-requested">Exame solicitado</span></td>
+              <td>Camila Rocha</td>
+              <td>28/04/2026 14:34</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="btn-action text-requested">Exames</button>
+                  <button class="btn-action text-blue">Atualizar</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="patient-name">Elisa Martins</td>
+              <td>UBS Central</td>
+              <td><span class="status-pill status-finished">Finalizado</span></td>
+              <td>Camila Rocha</td>
+              <td>27/04/2026 14:34</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="btn-action text-finished">Finalizado</button>
+                  <button class="btn-action text-blue">Atualizar</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column: Abrir Novo Ciclo -->
+  <div class="grid-right">
+    <div class="card form-card">
+      <div class="card-header">
+        <h3 class="card-title">Abrir novo ciclo</h3>
+      </div>
+      <form class="action-form">
+        <div class="form-field">
+          <label for="patient-select">Paciente</label>
+          <select id="patient-select" class="form-select">
+            <option>Selecione</option>
+            <option>Fernando Costa</option>
+            <option>Bruno Carvalho</option>
+            <option>Daniel Souza</option>
+            <option>Carla Mendes</option>
+            <option>Ana Beatriz Lima</option>
+            <option>Elisa Martins</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="ubs-select">UBS</label>
+          <select id="ubs-select" class="form-select">
+            <option>UBS Central</option>
+            <option>UBS Jardim Primavera</option>
+          </select>
+        </div>
+        <button type="button" class="btn-submit">Abrir ciclo manual</button>
+      </form>
+    </div>
+  </div>
+</div>

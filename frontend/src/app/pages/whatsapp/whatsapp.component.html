@@ -1,0 +1,136 @@
+<div class="page-header">
+  <div class="header-title-area">
+    <span class="page-subtitle">ENVIO AUTOMÁTICO ATIVADO</span>
+    <h2 class="page-title">Notificações WhatsApp</h2>
+  </div>
+  <button class="btn-refresh">Atualizar</button>
+</div>
+
+<!-- Simulated Mode Alert -->
+<div class="simulated-alert">
+  <div class="alert-icon-area">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="alert-icon">
+      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+    </svg>
+  </div>
+  <div class="alert-content">
+    <strong class="alert-title">Modo simulado ativo</strong>
+    <p class="alert-desc">Configure WHATSAPP_API_URL, WHATSAPP_API_KEY e WHATSAPP_INSTANCE no .env para enviar mensagens reais. No modo atual, as mensagens são registradas, mas não enviadas de verdade.</p>
+  </div>
+</div>
+
+<!-- Filters Card -->
+<div class="card filter-card">
+  <div class="filter-group">
+    <div class="form-field">
+      <label for="ubs-filter">UBS</label>
+      <select id="ubs-filter" class="form-select">
+        <option>Todas</option>
+        <option>UBS Central</option>
+        <option>UBS Jardim Primavera</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- Main Grid -->
+<div class="page-grid">
+  <!-- Left Column: Histórico de Notificações -->
+  <div class="grid-left">
+    <div class="card table-card">
+      <div class="card-header">
+        <h3 class="card-title">Histórico de notificações</h3>
+      </div>
+
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Paciente</th>
+              <th>Tipo</th>
+              <th>Canal</th>
+              <th>Status</th>
+              <th>Mensagem</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="patient-name">Carla Mendes</td>
+              <td>agendamento_exame</td>
+              <td>whatsapp</td>
+              <td><span class="status-pill status-sent">enviado</span></td>
+              <td class="message-text">Seu exame foi agendado. Compareça com documento e cartão SUS.</td>
+            </tr>
+            <tr>
+              <td class="patient-name">Daniel Souza</td>
+              <td>lembrete_1_dia</td>
+              <td>whatsapp</td>
+              <td><span class="status-pill status-sent">enviado</span></td>
+              <td class="message-text">Lembrete: seu exame acontecerá amanhã na UBS Jardim Primavera.</td>
+            </tr>
+            <tr>
+              <td class="patient-name">Elisa Martins</td>
+              <td>resultado_disponivel</td>
+              <td>whatsapp</td>
+              <td><span class="status-pill status-sent">enviado</span></td>
+              <td class="message-text">Seu resultado está disponível para retirada na UBS Central.</td>
+            </tr>
+            <tr>
+              <td class="patient-name">Ana Beatriz Lima</td>
+              <td>lembrete_7_dias</td>
+              <td>whatsapp</td>
+              <td><span class="status-pill status-sent">enviado</span></td>
+              <td class="message-text">A UBS identificou pendência no seu ciclo de atendimento. Entre em contato.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column: Enviar Notificação Form -->
+  <div class="grid-right">
+    <div class="card form-card">
+      <div class="card-header">
+        <h3 class="card-title">Enviar notificação</h3>
+      </div>
+      <form class="action-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="patient-select">Paciente</label>
+            <select id="patient-select" class="form-select">
+              <option>Selecione</option>
+              <option>Carla Mendes</option>
+              <option>Daniel Souza</option>
+              <option>Elisa Martins</option>
+              <option>Ana Beatriz Lima</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="notification-type">Tipo</label>
+            <select id="notification-type" class="form-select">
+              <option>retorno</option>
+              <option>lembrete</option>
+              <option>aviso</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="schedule-date">Data programada</label>
+          <input type="datetime-local" id="schedule-date" class="form-input">
+        </div>
+
+        <div class="form-field">
+          <label for="message-content">Mensagem</label>
+          <textarea id="message-content" class="form-textarea" placeholder="Digite a mensagem...">A UBS solicita seu retorno para continuidade do atendimento.</textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn-generate">Gerar mensagem</button>
+          <button type="button" class="btn-submit">Criar e enviar automaticamente</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

@@ -1,1 +1,64 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Color Palette */
+  --bg-primary: #f4f6fa;
+  --sidebar-bg: #0e222e;
+  --sidebar-hover: #163040;
+  --sidebar-active: #104b4e;
+  --sidebar-text: #c3cfd9;
+  --sidebar-active-text: #ffffff;
+  
+  --card-bg: #ffffff;
+  --text-primary: #1a202c;
+  --text-secondary: #4a5568;
+  --text-muted: #718096;
+  --border-color: #e2e8f0;
+  
+  --primary-teal: #0b666a;
+  --primary-teal-hover: #074b4e;
+  --primary-blue-bg: #d8ebff;
+  --primary-blue-text: #007bff;
+  --primary-blue-hover: #c6e2ff;
+  
+  /* Status Colors */
+  --status-green-bg: #e6f9ed;
+  --status-green-text: #1e7e34;
+  --status-yellow-bg: #fff8e6;
+  --status-yellow-text: #b27d00;
+  --status-blue-bg: #e6f2ff;
+  --status-blue-text: #0066cc;
+
+  /* Typography */
+  --font-family: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--font-family);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}

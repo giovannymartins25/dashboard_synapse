@@ -1,0 +1,209 @@
+<div class="page-header">
+  <div class="header-title-area">
+    <span class="page-subtitle">CADASTRO E ACOMPANHAMENTO</span>
+    <h2 class="page-title">Pacientes</h2>
+  </div>
+  <button class="btn-primary-header">Cadastrar</button>
+</div>
+
+<!-- Filters Card -->
+<div class="card filter-card">
+  <div class="filter-group">
+    <div class="form-field">
+      <label for="ubs-filter">UBS</label>
+      <select id="ubs-filter" class="form-select">
+        <option>Todas</option>
+        <option>UBS Central</option>
+        <option>UBS Jardim Primavera</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- Main Grid -->
+<div class="page-grid">
+  <!-- Left Column: Lista de Pacientes -->
+  <div class="grid-left">
+    <div class="card table-card">
+      <div class="card-header">
+        <h3 class="card-title">Lista de pacientes</h3>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar por nome ou CPF" class="form-input search-input">
+        <button class="btn-search">Buscar</button>
+      </div>
+
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>CPF</th>
+              <th>Telefone</th>
+              <th>UBS</th>
+              <th>Realoc.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Ana Beatriz Lima</a>
+              </td>
+              <td>11122233344</td>
+              <td>11988880001</td>
+              <td>UBS Central</td>
+              <td>Sim</td>
+            </tr>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Bruno Carvalho</a>
+              </td>
+              <td>22233344455</td>
+              <td>11988880002</td>
+              <td>UBS Central</td>
+              <td>Sim</td>
+            </tr>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Carla Mendes</a>
+              </td>
+              <td>33344455566</td>
+              <td>11988880003</td>
+              <td>UBS Central</td>
+              <td>Não</td>
+            </tr>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Daniel Souza</a>
+              </td>
+              <td>44455566677</td>
+              <td>11988880004</td>
+              <td>UBS Jardim Primavera</td>
+              <td>Sim</td>
+            </tr>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Elisa Martins</a>
+              </td>
+              <td>55566677788</td>
+              <td>11988880005</td>
+              <td>UBS Central</td>
+              <td>Não</td>
+            </tr>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Fernando Costa</a>
+              </td>
+              <td>66677788899</td>
+              <td>11988880006</td>
+              <td>UBS Jardim Primavera</td>
+              <td>Sim</td>
+            </tr>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Gabriela Alves</a>
+              </td>
+              <td>77788899900</td>
+              <td>11988880007</td>
+              <td>UBS Central</td>
+              <td>Sim</td>
+            </tr>
+            <tr>
+              <td class="patient-name">
+                <a [routerLink]="['/pacientes/prontuario']" class="patient-link">Helena Dias</a>
+              </td>
+              <td>88899900011</td>
+              <td>11988880008</td>
+              <td>UBS Jardim Primavera</td>
+              <td>Não</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column: Cadastrar Paciente Form -->
+  <div class="grid-right">
+    <div class="card form-card">
+      <div class="card-header">
+        <h3 class="card-title">Cadastrar paciente</h3>
+      </div>
+      <form class="action-form">
+        <!-- Row 1: Nome, CPF -->
+        <div class="form-row">
+          <div class="form-field">
+            <label for="patient-name-input">Nome</label>
+            <input type="text" id="patient-name-input" class="form-input">
+          </div>
+          <div class="form-field">
+            <label for="patient-cpf-input">CPF</label>
+            <input type="text" id="patient-cpf-input" class="form-input">
+          </div>
+        </div>
+
+        <!-- Row 2: Nascimento, Telefone -->
+        <div class="form-row">
+          <div class="form-field">
+            <label for="patient-birth-input">Nascimento</label>
+            <input type="date" id="patient-birth-input" class="form-input">
+          </div>
+          <div class="form-field">
+            <label for="patient-phone-input">Telefone</label>
+            <input type="text" id="patient-phone-input" class="form-input">
+          </div>
+        </div>
+
+        <!-- Row 3: E-mail, Endereço -->
+        <div class="form-row">
+          <div class="form-field">
+            <label for="patient-email-input">E-mail</label>
+            <input type="email" id="patient-email-input" class="form-input">
+          </div>
+          <div class="form-field">
+            <label for="patient-address-input">Endereço</label>
+            <input type="text" id="patient-address-input" class="form-input">
+          </div>
+        </div>
+
+        <!-- Row 4: UBS, Latitude -->
+        <div class="form-row">
+          <div class="form-field">
+            <label for="patient-ubs-select">UBS</label>
+            <select id="patient-ubs-select" class="form-select">
+              <option>Sem UBS</option>
+              <option>UBS Central</option>
+              <option>UBS Jardim Primavera</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="patient-lat-input">Latitude</label>
+            <input type="text" id="patient-lat-input" class="form-input">
+          </div>
+        </div>
+
+        <!-- Row 5: Longitude, Checkbox -->
+        <div class="form-row align-center">
+          <div class="form-field">
+            <label for="patient-lng-input">Longitude</label>
+            <input type="text" id="patient-lng-input" class="form-input">
+          </div>
+          <div class="form-field checkbox-field">
+            <label class="checkbox-container">
+              <input type="checkbox" id="patient-realloc-checkbox">
+              <span class="checkmark"></span>
+              Aceita realocação
+            </label>
+          </div>
+        </div>
+
+        <!-- Row 6: Buttons -->
+        <div class="form-actions">
+          <button type="button" class="btn-submit">Salvar</button>
+          <button type="button" class="btn-cancel">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
